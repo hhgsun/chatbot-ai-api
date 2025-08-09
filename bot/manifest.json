@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.11/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.11",
+  "version": "1.0.0",
+  "id": "4eddf4e3-8f30-42b8-9e5a-74e9cb6a28a5",
+  "packageName": "com.byfinago.bot",
+  "name": {
+    "short": "ByFinago",
+    "full": "ByFinago Chat Bot"
+  },
+  "description": {
+    "short": "ByFinago Teams Bot",
+    "full": "Kullanıcının yazdığını tekrar eden bir bot"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "bots": [
+    {
+      "botId": "06f53646-f319-419e-bdb6-a69abd162131",
+      "scopes": ["personal"],
+      "supportsFiles": false,
+      "isNotificationOnly": false
+    }
+  ],
+  "validDomains": [ "https://21bb-90-158-29-222.ngrok-free.app" ],
+  "permissions": [ "identity", "messageTeamMembers" ]
+}

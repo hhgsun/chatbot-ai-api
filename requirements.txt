@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+langchain
+langchain-community
+pdfplumber
+openpyxl
+pymupdf
+pypdf
+chromadb
+ollama
+sqlalchemy
+pyodbc
+unstructured
